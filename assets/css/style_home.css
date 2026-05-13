@@ -1,0 +1,46 @@
+/* Background full page */
+body {
+    background-image: url('../img/bce6c0da-aede-459b-9a0e-52cf9e155d20.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #000000;
+}
+
+/* Overlay agar teks tetap jelas */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(42, 124, 255, 0.6);
+    /* gelap transparan */
+    z-index: -1;
+}
+
+/* Navbar transparan */
+.navbar {
+    background-color: rgba(0, 123, 255, 0.8) !important;
+    border-radius: 0 0 8px 8px;
+}
+
+/* Container agar konten lebih menarik */
+.container {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 12px;
+    margin-top: 20px;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Heading welcome */
+h1.text-center,
+h3.text-center {
+    color: #f8f9fa;
+    text-shadow: 1px 1px 2px black;
+}
